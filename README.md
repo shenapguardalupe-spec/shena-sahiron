@@ -15,7 +15,6 @@ I'm an Executive Assistant with 4+ years of experience supporting founders and t
 - ⚙️ GoHighLevel admin & automation setup
 - 📅 Calendar & email management
 - 🔍 Lead generation & CRM management
-- 🔁 Zapier workflow setup
 
 ---
 
